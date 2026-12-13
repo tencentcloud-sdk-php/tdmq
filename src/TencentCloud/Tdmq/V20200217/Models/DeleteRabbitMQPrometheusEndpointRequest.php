@@ -18,28 +18,16 @@ namespace TencentCloud\Tdmq\V20200217\Models;
 use TencentCloud\Common\AbstractModel;
 
 /**
- * VPC配置信息
+ * DeleteRabbitMQPrometheusEndpoint请求参数结构体
  *
- * @method string getVpcId() 获取vpc的id
- * @method void setVpcId(string $VpcId) 设置vpc的id
- * @method string getSubnetId() 获取子网id
- * @method void setSubnetId(string $SubnetId) 设置子网id
+
  */
-class VpcConfig extends AbstractModel
+class DeleteRabbitMQPrometheusEndpointRequest extends AbstractModel
 {
-    /**
-     * @var string vpc的id
-     */
-    public $VpcId;
+
 
     /**
-     * @var string 子网id
-     */
-    public $SubnetId;
 
-    /**
-     * @param string $VpcId vpc的id
-     * @param string $SubnetId 子网id
      */
     function __construct()
     {
@@ -54,12 +42,6 @@ class VpcConfig extends AbstractModel
         if ($param === null) {
             return;
         }
-        if (array_key_exists("VpcId",$param) and $param["VpcId"] !== null) {
-            $this->VpcId = $param["VpcId"];
-        }
 
-        if (array_key_exists("SubnetId",$param) and $param["SubnetId"] !== null) {
-            $this->SubnetId = $param["SubnetId"];
-        }
     }
 }
